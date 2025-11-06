@@ -5,3 +5,6 @@ transformers
 pandas
 numpy
 geopy
+einops
+matplotlib
+opencv-python

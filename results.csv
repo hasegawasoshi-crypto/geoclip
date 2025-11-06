@@ -1,0 +1,33 @@
+filename,output_value
+20250817_132510.jpg,Top 5 GPS Predictions
+=====================
+Prediction 1: (35.746513, 139.570312)
+Probability: 0.015147
+
+Prediction 2: (34.732857, 135.777283)
+Probability: 0.012371
+
+Prediction 3: (36.191502, 139.281006)
+Probability: 0.005852
+
+Prediction 4: (36.107777, 140.103333)
+Probability: 0.005598
+
+Prediction 5: (36.190903, 139.281235)
+Probability: 0.005581
+20250817_132606.jpg,Top 5 GPS Predictions
+=====================
+Prediction 1: (35.746513, 139.570312)
+Probability: 0.015147
+
+Prediction 2: (34.732857, 135.777283)
+Probability: 0.012371
+
+Prediction 3: (36.191502, 139.281006)
+Probability: 0.005852
+
+Prediction 4: (36.107777, 140.103333)
+Probability: 0.005598
+
+Prediction 5: (36.190903, 139.281235)
+Probability: 0.005581
